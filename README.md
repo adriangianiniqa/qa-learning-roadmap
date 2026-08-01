@@ -1,29 +1,44 @@
-# QA Learning Roadmap
+# 👋 Hi, I'm Adrián Gianini
 
-Hi! I'm Adrián Gianini.
+## QA Engineer | Manual Testing | Future QA Automation Engineer
 
-I'm a QA professional with experience in Manual Testing and Technical Support.
+Welcome to my learning roadmap.
 
-My goal is to become a QA Automation Engineer, mastering Java, Selenium, API Testing and modern testing frameworks.
+I have experience in Manual Testing and Technical Support, and I'm currently focusing on becoming a QA Automation Engineer.
 
-## Current Roadmap
+## 🚀 Current Learning Path
 
-- [ ] Java Fundamentals
-- [ ] Object Oriented Programming
-- [ ] Git & GitHub
-- [ ] Selenium WebDriver
-- [ ] JUnit
-- [ ] Maven
-- [ ] SQL
-- [ ] Postman
-- [ ] REST Assured
-- [ ] Jenkins
-- [ ] Docker
-- [ ] Playwright
+- ✅ Manual Testing
+- ✅ Technical Support
+- 🔄 Java
+- 🔄 Object-Oriented Programming (OOP)
+- ⏳ Selenium WebDriver
+- ⏳ JUnit
+- ⏳ Maven
+- ⏳ Git & GitHub
+- ⏳ SQL
+- ⏳ Postman
+- ⏳ REST Assured
+- ⏳ Jenkins
+- ⏳ Docker
+- ⏳ Playwright
 
-## Goals
+---
+
+## 🎯 Professional Goals
 
 - Build professional automation frameworks.
-- Create a strong GitHub portfolio.
-- Get a QA Automation position.
+- Improve Java programming skills.
+- Create real automation projects.
+- Work as a QA Automation Engineer.
 - Prepare for international opportunities.
+
+---
+
+## 📚 Current Repository
+
+This repository documents my learning journey, projects, notes and weekly progress.
+
+Every new technology I learn will become a real project hosted on GitHub.
+
+Thanks for visiting my profile!
