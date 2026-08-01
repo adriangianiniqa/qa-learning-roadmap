@@ -42,3 +42,22 @@ This repository documents my learning journey, projects, notes and weekly progre
 Every new technology I learn will become a real project hosted on GitHub.
 
 Thanks for visiting my profile!
+
+## 👨‍💻 About Me
+
+I'm a QA professional with almost 3 years of experience in Manual Testing and previous experience in Technical Support.
+
+Currently, I'm focused on becoming a QA Automation Engineer by improving my skills in Java, Selenium, API Testing and automation frameworks.
+
+I strongly believe in continuous learning and building real-world projects.
+
+## 🛠 Skills
+
+- Manual Testing
+- Test Case Design
+- Bug Reporting
+- Jira
+- Azure DevOps (si lo usás)
+- Java
+- SQL
+- Git
