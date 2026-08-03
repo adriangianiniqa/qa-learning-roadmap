@@ -1,23 +1,37 @@
 # 👋 Hi, I'm Adrián Gianini
 
-## QA Engineer | Manual Testing | Future QA Automation Engineer
+## QA Engineer | Manual Testing | Learning Test Automation with Java & Selenium
 
-Welcome to my learning roadmap.
+Welcome to my GitHub!
 
-I have experience in Manual Testing and Technical Support, and I'm currently focusing on becoming a QA Automation Engineer.
+I'm a QA professional with experience in Manual Testing and Technical Support, currently expanding my skills in Test Automation.
+
+My goal is to build reliable automation frameworks, improve software quality, and continuously grow as a QA Engineer.
+
+---
 
 ## 🚀 Current Learning Path
 
+### Completed
+
 - ✅ Manual Testing
-- ✅ Technical Support
-- 🔄 Java
-- 🔄 Object-Oriented Programming (OOP)
-- ⏳ Selenium WebDriver
+- ✅ Test Case Design
+- ✅ SQL Fundamentals
+- ✅ Java Fundamentals
+- ✅ Object-Oriented Programming (OOP)
+- ✅ HTML
+- ✅ DevOps Fundamentals
+
+### Currently Learning
+
+- 🔄 Selenium WebDriver
+- 🔄 API Testing
+- 🔄 Git & GitHub
+
+### Next Steps
+
 - ⏳ JUnit
 - ⏳ Maven
-- ⏳ Git & GitHub
-- ⏳ SQL
-- ⏳ Postman
 - ⏳ REST Assured
 - ⏳ Jenkins
 - ⏳ Docker
@@ -25,39 +39,66 @@ I have experience in Manual Testing and Technical Support, and I'm currently foc
 
 ---
 
-## 🎯 Professional Goals
+## 💼 Professional Experience
 
-- Build professional automation frameworks.
-- Improve Java programming skills.
-- Create real automation projects.
-- Work as a QA Automation Engineer.
-- Prepare for international opportunities.
+- Nearly 3 years of experience in Manual Testing.
+- Previous experience in Technical Support.
+- Experience designing and executing test cases.
+- Bug reporting and defect tracking.
+- Agile team collaboration.
 
 ---
 
-## 📚 Current Repository
-
-This repository documents my learning journey, projects, notes and weekly progress.
-
-Every new technology I learn will become a real project hosted on GitHub.
-
-Thanks for visiting my profile!
-
-## 👨‍💻 About Me
-
-I'm a QA professional with almost 3 years of experience in Manual Testing and previous experience in Technical Support.
-
-Currently, I'm focused on becoming a QA Automation Engineer by improving my skills in Java, Selenium, API Testing and automation frameworks.
-
-I strongly believe in continuous learning and building real-world projects.
-
-## 🛠 Skills
+## 🛠 Technical Skills
 
 - Manual Testing
 - Test Case Design
 - Bug Reporting
+- Azure DevOps
 - Jira
-- Azure DevOps (si lo usás)
 - Java
 - SQL
+- Selenium WebDriver
 - Git
+- Maven (Learning)
+- REST APIs
+- API Testing
+
+---
+
+## 📂 Current Repository
+
+This repository documents my learning journey.
+
+Every technology I learn becomes a real project that I publish on GitHub.
+
+My objective is not only to study new technologies, but also to demonstrate them through practical projects.
+
+---
+
+## 🎯 Professional Goals
+
+- Build professional automation frameworks.
+- Strengthen my Java programming skills.
+- Develop real-world automation projects.
+- Transition into a QA Automation Engineer role.
+- Prepare for international career opportunities.
+
+---
+
+## 📈 2026 Roadmap
+
+- Complete Selenium Automation.
+- Build Java projects.
+- Develop an Automation Framework.
+- Learn REST Assured.
+- Improve Git & GitHub workflow.
+- Expand API Testing knowledge.
+
+---
+
+## 📫 Let's Connect
+
+Thank you for visiting my GitHub profile.
+
+Feel free to explore my repositories and follow my learning journey.
